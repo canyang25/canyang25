@@ -11,7 +11,7 @@ Seeking Summer 2027 internships in software, data, or AI/ML.
 - [AutoSRE](https://github.com/canyang25/AutoSRE) — tool-calling agent from a production alert to a fix
 
 **Open Source**
-- [LanceDB](https://github.com/lancedb/lancedb) — contributor to the Rust, Python, and Node SDKs ([#4432](https://github.com/lancedb/lancedb/pull/4432), [#4433](https://github.com/lancedb/lancedb/pull/4433), [#5165](https://github.com/lancedb/lancedb/pull/5165), [#5168](https://github.com/lancedb/lancedb/pull/5168), [#5166](https://github.com/lancedb/lancedb/pull/5166))
+- [LanceDB](https://github.com/lancedb/lancedb) — contributor to the Rust, Python, Node, and Java SDKs ([#4432](https://github.com/lancedb/lancedb/pull/4432), [#4433](https://github.com/lancedb/lancedb/pull/4433), [#5165](https://github.com/lancedb/lancedb/pull/5165), [#5168](https://github.com/lancedb/lancedb/pull/5168), [#5166](https://github.com/lancedb/lancedb/pull/5166), [#5164](https://github.com/lancedb/lancedb/pull/5164))
 
 <p align="center">
   <a href="https://prestonzhao.me/"><img src="https://img.shields.io/badge/Site-171717?style=flat&logo=githubpages&logoColor=white&logoWidth=16" alt="Site"></a>
