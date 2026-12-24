@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="854" height="98" viewBox="0 0 854 98" role="img" aria-labelledby="title">
+  <title id="title">CZ and a teal snake chasing a pineapple</title>
+  <style>
+    @keyframes chase { from { stroke-dashoffset: 700; } to { stroke-dashoffset: 0; } }
+    @keyframes arrive { from { opacity: 0; } to { opacity: 1; } }
+    @media (prefers-reduced-motion: no-preference) {
+      #trail { stroke-dasharray: 700 700; animation: chase 1.6s steps(50, end) both; }
+      #head { animation: arrive .08s linear 1.6s backwards; }
+    }
+  </style>
+  <defs>
+    <rect id="cell" x="1.5" y="1.5" width="11" height="11" rx="2.5"/>
+    <pattern id="grid" width="14" height="14" patternUnits="userSpaceOnUse">
+      <use xlink:href="#cell" fill="#8092a3" opacity=".14"/>
+    </pattern>
+    <linearGradient id="teal" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#0d9488" stop-opacity=".24"/>
+      <stop offset=".58" stop-color="#0d9488"/>
+      <stop offset="1" stop-color="#14b8a6"/>
+    </linearGradient>
+    <mask id="squares">
+      <rect width="854" height="98" fill="url(#tiles)"/>
+    </mask>
+    <pattern id="tiles" width="14" height="14" patternUnits="userSpaceOnUse">
+      <use xlink:href="#cell" fill="white"/>
+    </pattern>
+  </defs>
+
+  <path fill="url(#grid)" d="M0 0h854v98H0z"/>
+  <g mask="url(#squares)">
+    <path fill="#0d9488" d="M42 14h56v14H42z M28 28h14v42H28z M42 70h56v14H42z
+      M112 14h70v14h-70z M154 28h14v14h-14z M140 42h14v14h-14z M126 56h14v14h-14z M112 70h70v14h-70z"/>
+    <path id="trail" fill="none" stroke="url(#teal)" stroke-width="14"
+      d="M224 49H315V21H399V77H525V49H609V21H665V63H742"/>
+  </g>
+  <g id="head">
+    <rect x="743.5" y="57.5" width="11" height="11" rx="3" fill="#14b8a6"/>
+    <circle cx="751" cy="60.5" r="1.25" fill="#042f2e"/>
+    <circle cx="751" cy="65.5" r="1.25" fill="#042f2e"/>
+  </g>
+  <g transform="translate(783 32) scale(3.5)" shape-rendering="crispEdges">
+    <path fill="#0d9488" d="M1 1h2v1h1V0h1v2h1V1h2v1H7v1H6v2H3V3H2V2H1z"/>
+    <path fill="#f59e0b" d="M2 4h5v1h1v5H7v1H2v-1H1V5h1z"/>
+    <path fill="#fcd34d" d="M2 5h4v1h1v3H6v1H2z"/>
+    <path fill="#d97706" d="M3 6h1v1H3z M5 6h1v1H5z M4 8h1v1H4z M2 8h1v1H2z M6 8h1v1H6z"/>
+  </g>
+</svg>
